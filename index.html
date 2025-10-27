@@ -1,0 +1,167 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Engineering College — Home</title>
+    <meta name="description" content="Engineering College — practical, modern engineering education. Programs, admissions, student life and contact information." />
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+  </head>
+  <body id="page-home">
+    <!-- Fixed top navbar -->
+    <header class="site-header">
+      <nav class="navbar navbar-expand-lg navbar-dark bg-primary fixed-top" aria-label="Main navigation">
+        <div class="container">
+          <a class="navbar-brand d-flex align-items-center" href="index.html">
+            <img src="assets/logo.svg" alt="Engineering College logo" width="36" height="36" class="me-2">
+            <span>Engineering College</span>
+          </a>
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-controls="mainNav" aria-expanded="false" aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+          </button>
+          <div class="collapse navbar-collapse" id="mainNav">
+            <ul class="navbar-nav ms-auto">
+              <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+              <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+              <li class="nav-item"><a class="nav-link" href="admissions.html">Admissions</a></li>
+              <li class="nav-item"><a class="nav-link" href="student-life.html">Student Life</a></li>
+              <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+              <li class="nav-item"><a class="btn btn-outline-light ms-2" href="registration.html">Register</a></li>
+            </ul>
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <main class="site-main">
+  <section class="hero py-5">
+        <div class="container py-5">
+          <div class="row align-items-center">
+            <div class="col-lg-7">
+              <h1 class="display-5">Engineering College</h1>
+              <p class="lead">Prepare for practical careers with modern labs, industry-aligned curricula, and supportive student services.</p>
+              <p>
+                <a class="btn btn-primary btn-lg me-2" href="registration.html">Apply Now</a>
+                <a class="btn btn-outline-primary btn-lg" href="about.html">Explore Programs</a>
+              </p>
+            </div>
+            <div class="col-lg-5 d-none d-lg-block">
+              <img src="c:\Users\HP\Downloads\hdimg5fcae2eae7ea2829356ef227087782.jpg" alt="Students and campus illustration" class="img-fluid shadow-sm" width="420">
+              <p class="img-marker" aria-hidden="true"><u></u></p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="programs py-5">
+        <div class="container">
+          <div class="d-flex justify-content-between align-items-center mb-3">
+            <h2 class="h3">Featured Programs</h2>
+            <div>
+              <label for="filterPrograms" class="visually-hidden">Filter programs</label>
+              <select id="filterPrograms" class="form-select form-select-sm" aria-label="Filter programs">
+                <option value="all">All levels</option>
+                <option value="undergrad">Undergraduate</option>
+                <option value="postgrad">Postgraduate</option>
+                <option value="diploma">Diploma</option>
+              </select>
+            </div>
+          </div>
+
+          <div id="programList" class="row g-3">
+            <div class="col-md-6 col-lg-4" data-level="undergrad">
+              <article class="card h-100">
+                <div class="card-body">
+                  <h3 class="h5 card-title">B.Eng. Mechanical Engineering</h3>
+                  <p class="img-marker" aria-hidden="true"><u>Здесь добавить изображение программы: assets/program-mech.jpg</u></p>
+                  <p class="card-text">A practical program focused on design, manufacturing and thermofluids with hands-on lab modules.</p>
+                </div>
+                <div class="card-footer bg-transparent border-0">
+                  <a href="about.html#mech" class="stretched-link">Learn more</a>
+                </div>
+              </article>
+            </div>
+            <div class="col-md-6 col-lg-4" data-level="undergrad">
+              <article class="card h-100">
+                <div class="card-body">
+                  <h3 class="h5 card-title">B.Eng. Electrical & Electronics</h3>
+                  <p class="img-marker" aria-hidden="true"><u>Здесь добавить изображение программы: assets/program-ee.jpg</u></p>
+                  <p class="card-text">Covers circuits, power systems, and embedded systems with industry project partnerships.</p>
+                </div>
+                <div class="card-footer bg-transparent border-0">
+                  <a href="about.html#ee" class="stretched-link">Learn more</a>
+                </div>
+              </article>
+            </div>
+            <div class="col-md-6 col-lg-4" data-level="postgrad">
+              <article class="card h-100">
+                <div class="card-body">
+                  <h3 class="h5 card-title">M.Sc. Data & Systems</h3>
+                  <p class="img-marker" aria-hidden="true"><u>Здесь добавить изображение программы: assets/program-data.jpg</u></p>
+                  <p class="card-text">Postgraduate study in data-driven engineering and control systems with capstone options.</p>
+                </div>
+                <div class="card-footer bg-transparent border-0">
+                  <a href="about.html#data" class="stretched-link">Learn more</a>
+                </div>
+              </article>
+            </div>
+          </div>
+        </div>
+      </section>
+
+  <section class="news py-5">
+        <div class="container">
+          <h2 class="h3 mb-3">Campus Highlights</h2>
+          <div class="row g-3">
+            <div class="col-md-4">
+              <article class="card">
+                <img src="assets/event1.svg" class="card-img-top" alt="Students at a lab event">
+                <p class="img-marker" aria-hidden="true"><u>Здесь добавить изображение для карточки: assets/event1.jpg</u></p>
+                <div class="card-body">
+                  <h3 class="h6">Robotics Fair</h3>
+                  <p class="mb-0">Student teams showcased prototype robots built during term projects.</p>
+                </div>
+              </article>
+            </div>
+            <div class="col-md-4">
+              <article class="card">
+                <img src="assets/event2.svg" class="card-img-top" alt="Club meetup illustration">
+                <p class="img-marker" aria-hidden="true"><u>Здесь добавить изображение для карточки: assets/event2.jpg</u></p>
+                <div class="card-body">
+                  <h3 class="h6">Engineering Clubs Day</h3>
+                  <p class="mb-0">Clubs and societies introduce members and upcoming events.</p>
+                </div>
+              </article>
+            </div>
+            <div class="col-md-4">
+              <article class="card">
+                <img src="assets/event3.svg" class="card-img-top" alt="Graduation illustration">
+                <p class="img-marker" aria-hidden="true"><u>Здесь добавить изображение для карточки: assets/event3.jpg</u></p>
+                <div class="card-body">
+                  <h3 class="h6">Open Labs</h3>
+                  <p class="mb-0">Prospective students can tour labs and meet faculty on scheduled open days.</p>
+                </div>
+              </article>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer bg-primary text-white py-4 mt-5">
+      <div class="container d-flex justify-content-between align-items-center">
+        <div>
+          <strong>Engineering College</strong><br>
+          <small>123 Main Street, City — admissions@engcollege.example</small>
+        </div>
+        <div>
+          <a href="contact.html" class="text-white">Contact</a>
+        </div>
+      </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="js/main.js" defer></script>
+  </body>
+</html>
